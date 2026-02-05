@@ -1,0 +1,741 @@
+[2025-09-18 12:58:22] [INFO] [hooks]: Setting up test environment
+[2025-09-18 12:58:22] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 12:58:22] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 12:58:22] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 12:58:23] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 12:58:30] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 12:58:32] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 12:58:35] [INFO] [airbnb-steps]: Entered destination: United States
+[2025-09-18 12:58:35] [INFO] [wrapper]: Waiting for text=United States to be visible
+[2025-09-18 12:58:35] [INFO] [wrapper]: Clicking on: text=United States
+[2025-09-18 12:58:35] [INFO] [airbnb-steps]: Clicked on "United States" from the dropdown
+[2025-09-18 12:58:35] [INFO] [wrapper]: Clicking on: (//button[contains(@aria-label,'Available. Select as check-in date.')])[1]
+[2025-09-18 12:58:36] [INFO] [airbnb-steps]: Selected check-in date
+[2025-09-18 12:58:36] [INFO] [wrapper]: Clicking on: //*[text()='Anytime']
+[2025-09-18 12:58:45] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 12:58:45] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 12:58:45] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 12:58:46] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 13:04:54] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:04:54] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:04:54] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:04:54] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:04:55] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 13:05:00] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:05:00] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:05:00] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:05:01] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 13:05:03] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:05:03] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:05:03] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:07:40] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:07:40] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:07:40] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:07:40] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:07:41] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 13:07:44] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:07:44] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:07:44] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:07:45] [INFO] [wrapper]: Navigating to: https://www.airbnb.co.in/homes
+[2025-09-18 13:07:52] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:07:54] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:07:55] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:07:55] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:07:55] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:08:32] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:08:32] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:08:32] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:08:32] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:08:33] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:08:43] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:08:45] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:09:15] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:09:16] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Filter-Property-based-on-amenities1758181155701-failure.png
+[2025-09-18 13:09:17] [INFO] [hooks]: Trace saved to: ./reports/traces/Filter-Property-based-on-amenities1758181156311.zip
+[2025-09-18 13:09:18] [INFO] [hooks]: Scenario completed in 45361ms
+[2025-09-18 13:09:18] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:09:18] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:09:18] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:09:25] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:09:27] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:09:28] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:09:28] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:09:28] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:16:59] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:16:59] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:16:59] [INFO] [hooks]: Starting scenario: Check-on-flight-status-based
+[2025-09-18 13:16:59] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:17:00] [INFO] [hooks]: Finishing scenario: Check-on-flight-status-based
+[2025-09-18 13:17:01] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Check-on-flight-status-based1758181620743-failure.png
+[2025-09-18 13:17:01] [INFO] [hooks]: Trace saved to: ./reports/traces/Check-on-flight-status-based1758181621004.zip
+[2025-09-18 13:17:01] [INFO] [hooks]: Scenario completed in 1796ms
+[2025-09-18 13:17:01] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:17:01] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:17:02] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:17:10] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:17:12] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:17:42] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:17:42] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Filter-Property-based-on-amenities1758181662244-failure.png
+[2025-09-18 13:17:43] [INFO] [hooks]: Trace saved to: ./reports/traces/Filter-Property-based-on-amenities1758181662441.zip
+[2025-09-18 13:17:43] [INFO] [hooks]: Scenario completed in 42403ms
+[2025-09-18 13:17:43] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:17:43] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:17:44] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:17:51] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:17:53] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:17:53] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:17:53] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:44:36] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:44:36] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:44:36] [INFO] [hooks]: Starting scenario: Check-on-flight-status-based-on-route
+[2025-09-18 13:44:36] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:44:37] [INFO] [hooks]: Finishing scenario: Check-on-flight-status-based-on-route
+[2025-09-18 13:44:37] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Check-on-flight-status-based-on-route1758183277478-failure.png
+[2025-09-18 13:44:37] [INFO] [hooks]: Trace saved to: ./reports/traces/Check-on-flight-status-based-on-route1758183277677.zip
+[2025-09-18 13:44:37] [INFO] [hooks]: Scenario completed in 1435ms
+[2025-09-18 13:44:37] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:44:37] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:44:38] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:44:44] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:44:46] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:45:16] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:45:16] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Filter-Property-based-on-amenities1758183316765-failure.png
+[2025-09-18 13:45:17] [INFO] [hooks]: Trace saved to: ./reports/traces/Filter-Property-based-on-amenities1758183316972.zip
+[2025-09-18 13:45:17] [INFO] [hooks]: Scenario completed in 39883ms
+[2025-09-18 13:45:17] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:45:17] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:45:18] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 13:45:24] [INFO] [airbnb-steps]: Navigated to Airbnb URL
+[2025-09-18 13:45:26] [INFO] [wrapper]: Filling //*[@id='bigsearch-query-location-input'] with value: United States
+[2025-09-18 13:45:57] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:45:59] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Reserve-the-Hotel-property1758183357039-failure.png
+[2025-09-18 13:45:59] [INFO] [hooks]: Trace saved to: ./reports/traces/Reserve-the-Hotel-property1758183359183.zip
+[2025-09-18 13:46:00] [INFO] [hooks]: Scenario completed in 42324ms
+[2025-09-18 13:46:00] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:46:00] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:47:37] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:47:37] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:47:37] [INFO] [hooks]: Starting scenario: Check-on-flight-status-based-on-route
+[2025-09-18 13:47:37] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:47:38] [INFO] [hooks]: Finishing scenario: Check-on-flight-status-based-on-route
+[2025-09-18 13:47:38] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Check-on-flight-status-based-on-route1758183458505-failure.png
+[2025-09-18 13:47:38] [INFO] [hooks]: Trace saved to: ./reports/traces/Check-on-flight-status-based-on-route1758183458703.zip
+[2025-09-18 13:47:39] [INFO] [hooks]: Scenario completed in 1435ms
+[2025-09-18 13:47:39] [INFO] [hooks]: Starting scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:47:39] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:47:39] [INFO] [hooks]: Finishing scenario: Filter-Property-based-on-amenities
+[2025-09-18 13:47:40] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Filter-Property-based-on-amenities1758183459831-failure.png
+[2025-09-18 13:47:40] [INFO] [hooks]: Trace saved to: ./reports/traces/Filter-Property-based-on-amenities1758183460052.zip
+[2025-09-18 13:47:40] [INFO] [hooks]: Scenario completed in 1352ms
+[2025-09-18 13:47:40] [INFO] [hooks]: Starting scenario: Reserve-the-Hotel-property
+[2025-09-18 13:47:40] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:47:41] [INFO] [hooks]: Finishing scenario: Reserve-the-Hotel-property
+[2025-09-18 13:47:41] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Reserve-the-Hotel-property1758183461154-failure.png
+[2025-09-18 13:47:41] [INFO] [hooks]: Trace saved to: ./reports/traces/Reserve-the-Hotel-property1758183461336.zip
+[2025-09-18 13:47:41] [INFO] [hooks]: Scenario completed in 1304ms
+[2025-09-18 13:47:41] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:47:41] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 13:56:24] [INFO] [hooks]: Setting up test environment
+[2025-09-18 13:56:24] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 13:56:24] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 13:56:24] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 13:56:25] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 13:56:25] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758183985368-failure.png
+[2025-09-18 13:56:25] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758183985570.zip
+[2025-09-18 13:56:25] [INFO] [hooks]: Scenario completed in 1575ms
+[2025-09-18 13:56:25] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 13:56:25] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 14:02:13] [INFO] [hooks]: Setting up test environment
+[2025-09-18 14:02:13] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 14:02:13] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 14:02:13] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 14:02:14] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 14:02:14] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758184334039-failure.png
+[2025-09-18 14:02:14] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758184334262.zip
+[2025-09-18 14:02:14] [INFO] [hooks]: Scenario completed in 1515ms
+[2025-09-18 14:02:14] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 14:02:14] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 14:04:42] [INFO] [hooks]: Setting up test environment
+[2025-09-18 14:04:42] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 14:04:42] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 14:04:42] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 14:04:43] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 14:04:43] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758184483653-failure.png
+[2025-09-18 14:04:43] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758184483884.zip
+[2025-09-18 14:04:44] [INFO] [hooks]: Scenario completed in 2151ms
+[2025-09-18 14:04:44] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 14:04:44] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 14:26:50] [INFO] [hooks]: Setting up test environment
+[2025-09-18 14:26:50] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 14:26:50] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 14:26:50] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 14:26:50] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 14:26:58] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 14:26:58] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 14:26:59] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758185818307-failure.png
+[2025-09-18 14:26:59] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758185819123.zip
+[2025-09-18 14:26:59] [INFO] [hooks]: Scenario completed in 9793ms
+[2025-09-18 14:26:59] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 14:26:59] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 14:27:30] [INFO] [hooks]: Setting up test environment
+[2025-09-18 14:27:30] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 14:27:30] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 14:27:30] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 14:27:31] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 14:27:37] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 14:27:37] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 14:27:37] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758185857369-failure.png
+[2025-09-18 14:27:38] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758185857836.zip
+[2025-09-18 14:27:38] [INFO] [hooks]: Scenario completed in 8061ms
+[2025-09-18 14:27:38] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 14:27:38] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 14:28:30] [INFO] [hooks]: Setting up test environment
+[2025-09-18 14:28:30] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 14:28:30] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 14:28:30] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 14:28:31] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 14:28:37] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 14:28:37] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 14:28:38] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 14:28:38] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 14:28:39] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758185918809-failure.png
+[2025-09-18 14:28:39] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758185919066.zip
+[2025-09-18 14:28:39] [INFO] [hooks]: Scenario completed in 9295ms
+[2025-09-18 14:28:39] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 14:28:39] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 16:13:28] [INFO] [hooks]: Setting up test environment
+[2025-09-18 16:13:28] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 16:13:28] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 16:13:28] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 16:13:29] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 16:13:36] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 16:13:36] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 16:13:36] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 16:13:36] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 16:13:36] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 16:13:38] [INFO] [wrapper]: Filling //input[@name='abcFormFieldElement40'] with value: Toronto-Pearson International Airport
+[2025-09-18 16:14:08] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 16:14:09] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758192248870-failure.png
+[2025-09-18 16:14:09] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758192249035.zip
+[2025-09-18 16:14:09] [INFO] [hooks]: Scenario completed in 41020ms
+[2025-09-18 16:14:09] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 16:14:09] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 17:56:39] [INFO] [hooks]: Setting up test environment
+[2025-09-18 17:56:39] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 17:56:39] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 17:56:39] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 17:56:40] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 17:56:46] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 17:56:46] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 17:56:47] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 17:56:47] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 17:56:47] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 17:56:47] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 17:56:48] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758198407954-failure.png
+[2025-09-18 17:56:48] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758198408177.zip
+[2025-09-18 17:56:49] [INFO] [hooks]: Scenario completed in 9196ms
+[2025-09-18 17:56:49] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 17:56:49] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 17:58:05] [INFO] [hooks]: Setting up test environment
+[2025-09-18 17:58:05] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 17:58:05] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 17:58:05] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 17:58:06] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 17:58:12] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 17:58:12] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 17:58:14] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 17:58:14] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 17:58:15] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 17:58:15] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 17:58:16] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758198495199-failure.png
+[2025-09-18 17:58:17] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758198496569.zip
+[2025-09-18 17:58:17] [INFO] [hooks]: Scenario completed in 12075ms
+[2025-09-18 17:58:17] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 17:58:17] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 18:03:18] [INFO] [hooks]: Setting up test environment
+[2025-09-18 18:03:18] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 18:03:18] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 18:03:18] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 18:03:19] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 18:03:25] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 18:03:25] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 18:03:26] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:03:26] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 18:03:26] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:03:26] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 18:03:27] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758198806750-failure.png
+[2025-09-18 18:03:28] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758198807894.zip
+[2025-09-18 18:03:28] [INFO] [hooks]: Scenario completed in 10539ms
+[2025-09-18 18:03:28] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 18:03:28] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 18:04:50] [INFO] [hooks]: Setting up test environment
+[2025-09-18 18:04:50] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 18:04:50] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 18:04:50] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 18:04:51] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 18:04:57] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 18:04:57] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 18:04:58] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:04:58] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 18:04:59] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:04:59] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 18:05:00] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758198899221-failure.png
+[2025-09-18 18:05:00] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758198900206.zip
+[2025-09-18 18:05:01] [INFO] [hooks]: Scenario completed in 11016ms
+[2025-09-18 18:05:01] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 18:05:01] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 18:11:01] [INFO] [hooks]: Setting up test environment
+[2025-09-18 18:11:01] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 18:11:01] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 18:11:01] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 18:11:02] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 18:11:11] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 18:11:11] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 18:11:11] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:11:11] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 18:11:11] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:11:11] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 18:11:13] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758199271896-failure.png
+[2025-09-18 18:11:13] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758199273007.zip
+[2025-09-18 18:11:14] [INFO] [hooks]: Scenario completed in 12866ms
+[2025-09-18 18:11:14] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 18:11:14] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 18:13:24] [INFO] [hooks]: Setting up test environment
+[2025-09-18 18:13:24] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 18:13:24] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 18:13:24] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 18:13:25] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 18:13:31] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 18:13:31] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 18:13:32] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:13:32] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 18:13:33] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 18:13:33] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 18:13:34] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758199413236-failure.png
+[2025-09-18 18:13:34] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758199414196.zip
+[2025-09-18 18:13:35] [INFO] [hooks]: Scenario completed in 10968ms
+[2025-09-18 18:13:35] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 18:13:35] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 19:12:54] [INFO] [hooks]: Setting up test environment
+[2025-09-18 19:12:54] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 19:12:54] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 19:12:54] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 19:12:55] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 19:13:02] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 19:13:02] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 19:13:02] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 19:13:02] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 19:13:03] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 19:13:03] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 19:13:04] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758202983701-failure.png
+[2025-09-18 19:13:05] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758202984747.zip
+[2025-09-18 19:13:05] [INFO] [hooks]: Scenario completed in 11774ms
+[2025-09-18 19:13:05] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 19:13:05] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-18 19:13:34] [INFO] [hooks]: Setting up test environment
+[2025-09-18 19:13:34] [INFO] [hooks]: Test environment setup complete
+[2025-09-18 19:13:34] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-18 19:13:34] [INFO] [hooks]: Using browser: chrome
+[2025-09-18 19:13:35] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/
+[2025-09-18 19:13:41] [INFO] [airbnb-steps]: Navigated to AirCanada URL
+[2025-09-18 19:13:41] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-18 19:13:42] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 19:13:42] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-18 19:13:42] [INFO] [airbnb-steps]: Clicked on flight status button
+[2025-09-18 19:13:42] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-18 19:13:43] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758203022574-failure.png
+[2025-09-18 19:13:44] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758203023785.zip
+[2025-09-18 19:13:44] [INFO] [hooks]: Scenario completed in 10135ms
+[2025-09-18 19:13:44] [INFO] [hooks]: Cleaning up test environment
+[2025-09-18 19:13:44] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 08:32:19] [INFO] [hooks]: Setting up test environment
+[2025-09-19 08:32:19] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 08:32:19] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:32:19] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:32:20] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:32:20] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758250940444-failure.png
+[2025-09-19 08:32:20] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758250940654.zip
+[2025-09-19 08:32:21] [INFO] [hooks]: Scenario completed in 2037ms
+[2025-09-19 08:32:21] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:32:21] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:32:21] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:32:22] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758250941865-failure.png
+[2025-09-19 08:32:22] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758250942133.zip
+[2025-09-19 08:32:22] [INFO] [hooks]: Scenario completed in 1417ms
+[2025-09-19 08:32:22] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 08:32:22] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 08:32:35] [INFO] [hooks]: Setting up test environment
+[2025-09-19 08:32:35] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 08:32:35] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:32:35] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:32:36] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:32:36] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758250956697-failure.png
+[2025-09-19 08:32:36] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758250956916.zip
+[2025-09-19 08:32:37] [INFO] [hooks]: Scenario completed in 1414ms
+[2025-09-19 08:32:37] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:32:37] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:32:37] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:32:38] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758250957995-failure.png
+[2025-09-19 08:32:38] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758250958226.zip
+[2025-09-19 08:32:38] [INFO] [hooks]: Scenario completed in 1288ms
+[2025-09-19 08:32:38] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 08:32:38] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 08:33:20] [INFO] [hooks]: Setting up test environment
+[2025-09-19 08:33:20] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 08:33:20] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:33:20] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:33:21] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:33:21] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758251001610-failure.png
+[2025-09-19 08:33:21] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758251001850.zip
+[2025-09-19 08:33:22] [INFO] [hooks]: Scenario completed in 1406ms
+[2025-09-19 08:33:22] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 08:33:22] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 08:33:22] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 08:33:23] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758251002872-failure.png
+[2025-09-19 08:33:23] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758251003076.zip
+[2025-09-19 08:33:23] [INFO] [hooks]: Scenario completed in 1271ms
+[2025-09-19 08:33:23] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 08:33:23] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 09:58:18] [INFO] [hooks]: Setting up test environment
+[2025-09-19 09:58:18] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 09:58:18] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 09:58:18] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 09:58:20] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 09:58:23] [INFO] [airbnb-steps]: Navigated to https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 09:58:23] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-19 09:58:25] [INFO] [airbnb-steps]: Clicked Flight status
+[2025-09-19 09:58:25] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-19 09:58:25] [INFO] [airbnb-steps]: Clicked Find by Routes
+[2025-09-19 09:58:25] [INFO] [wrapper]: Filling //input[@name='abcFormFieldElement40'] with value: Toronto-Pearson International Airport
+[2025-09-19 09:58:26] [INFO] [airbnb-steps]: Entered departure location: Toronto-Pearson International Airport
+[2025-09-19 09:58:26] [INFO] [wrapper]: Filling //input[@id='abcFormFieldElement41'] with value: Montreal-Trudeau International Airport
+[2025-09-19 09:58:26] [INFO] [airbnb-steps]: Entered arrival location: Montreal-Trudeau International Airport
+[2025-09-19 09:58:26] [INFO] [wrapper]: Clicking on: //div[@class='abc-form-element-main abc-form-element-combobox abc-form-element-custom-combobox user-select-none ng-star-inserted option-selected']
+[2025-09-19 09:58:26] [INFO] [airbnb-steps]: Opened date picker
+[2025-09-19 09:58:26] [INFO] [airbnb-steps]: Selected flight date
+[2025-09-19 09:58:26] [INFO] [wrapper]: Clicking on: //span[@class='ac-button-text ng-star-inserted']
+[2025-09-19 09:58:56] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 09:58:57] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758256136888-failure.png
+[2025-09-19 09:58:58] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758256137164.zip
+[2025-09-19 09:58:58] [INFO] [hooks]: Scenario completed in 40186ms
+[2025-09-19 09:58:58] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 09:58:58] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 09:59:46] [INFO] [hooks]: Setting up test environment
+[2025-09-19 09:59:46] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 09:59:46] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 09:59:46] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 09:59:47] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 09:59:50] [INFO] [airbnb-steps]: Navigated to https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 09:59:50] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Clicked Flight status
+[2025-09-19 09:59:52] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Clicked Find by Routes
+[2025-09-19 09:59:52] [INFO] [wrapper]: Filling //input[@name='abcFormFieldElement40'] with value: Toronto-Pearson International Airport
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Entered departure location: Toronto-Pearson International Airport
+[2025-09-19 09:59:52] [INFO] [wrapper]: Filling //input[@id='abcFormFieldElement41'] with value: Montreal-Trudeau International Airport
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Entered arrival location: Montreal-Trudeau International Airport
+[2025-09-19 09:59:52] [INFO] [wrapper]: Clicking on: //div[@class='abc-form-element-main abc-form-element-combobox abc-form-element-custom-combobox user-select-none ng-star-inserted option-selected']
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Opened date picker
+[2025-09-19 09:59:52] [INFO] [airbnb-steps]: Selected flight date
+[2025-09-19 09:59:52] [INFO] [wrapper]: Clicking on: //span[@class='ac-button-text ng-star-inserted']
+[2025-09-19 10:00:23] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 10:00:23] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758256223167-failure.png
+[2025-09-19 10:00:24] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758256223445.zip
+[2025-09-19 10:00:24] [INFO] [hooks]: Scenario completed in 37950ms
+[2025-09-19 10:00:24] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 10:00:24] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 10:12:44] [INFO] [hooks]: Setting up test environment
+[2025-09-19 10:12:44] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 10:12:44] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 10:12:44] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 10:12:45] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 10:12:48] [INFO] [airbnb-steps]: Navigated to https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 10:12:48] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-19 10:12:49] [INFO] [airbnb-steps]: Clicked Flight status
+[2025-09-19 10:12:49] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-19 10:12:50] [INFO] [airbnb-steps]: Clicked Find by Routes
+[2025-09-19 10:12:50] [INFO] [wrapper]: Filling //input[@name='abcFormFieldElement40'] with value: Toronto-Pearson International Airport
+[2025-09-19 10:12:50] [INFO] [airbnb-steps]: Entered departure location: Toronto-Pearson International Airport
+[2025-09-19 10:12:50] [INFO] [wrapper]: Filling //input[@id='abcFormFieldElement41'] with value: Montreal-Trudeau International Airport
+[2025-09-19 10:12:50] [INFO] [airbnb-steps]: Entered arrival location: Montreal-Trudeau International Airport
+[2025-09-19 10:12:50] [INFO] [wrapper]: Clicking on: //div[@class='abc-form-element-main abc-form-element-combobox abc-form-element-custom-combobox user-select-none ng-star-inserted option-selected']
+[2025-09-19 10:12:50] [INFO] [airbnb-steps]: Opened date picker
+[2025-09-19 10:12:51] [INFO] [airbnb-steps]: Selected flight date
+[2025-09-19 10:12:51] [INFO] [wrapper]: Clicking on: //span[@class='ac-button-text ng-star-inserted']
+[2025-09-19 10:13:21] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 10:13:21] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758257001375-failure.png
+[2025-09-19 10:13:23] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758257001662.zip
+[2025-09-19 10:13:23] [INFO] [hooks]: Scenario completed in 39657ms
+[2025-09-19 10:13:23] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 10:13:23] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 10:33:36] [INFO] [hooks]: Setting up test environment
+[2025-09-19 10:33:36] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 10:33:36] [INFO] [hooks]: Starting scenario: Positive-Scenario
+[2025-09-19 10:33:36] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 10:33:38] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 10:33:41] [INFO] [airbnb-steps]: Navigated to https://www.aircanada.com/home/ca/en/aco/flight-status
+[2025-09-19 10:33:41] [INFO] [wrapper]: Clicking on: //span[text()='Flight status']
+[2025-09-19 10:33:43] [INFO] [airbnb-steps]: Clicked Flight status
+[2025-09-19 10:33:43] [INFO] [wrapper]: Clicking on: //input[@value='route']
+[2025-09-19 10:33:43] [INFO] [airbnb-steps]: Clicked Find by Routes
+[2025-09-19 10:33:43] [INFO] [wrapper]: Filling //input[@name='abcFormFieldElement40'] with value: Toronto,Ontario,Canada
+[2025-09-19 10:33:43] [INFO] [airbnb-steps]: Entered departure location: Toronto,Ontario,Canada
+[2025-09-19 10:33:43] [INFO] [wrapper]: Filling //input[@id='abcFormFieldElement41'] with value: Montreal-Trudeau International Airport
+[2025-09-19 10:33:44] [INFO] [airbnb-steps]: Entered arrival location: Montreal-Trudeau International Airport
+[2025-09-19 10:33:44] [INFO] [wrapper]: Clicking on: //div[@class='abc-form-element-main abc-form-element-combobox abc-form-element-custom-combobox user-select-none ng-star-inserted option-selected']
+[2025-09-19 10:33:44] [INFO] [airbnb-steps]: Opened date picker
+[2025-09-19 10:33:44] [INFO] [airbnb-steps]: Selected flight date
+[2025-09-19 10:33:44] [INFO] [wrapper]: Clicking on: //span[@class='ac-button-text ng-star-inserted']
+[2025-09-19 10:34:14] [INFO] [hooks]: Finishing scenario: Positive-Scenario
+[2025-09-19 10:34:14] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/Positive-Scenario1758258254723-failure.png
+[2025-09-19 10:34:16] [INFO] [hooks]: Trace saved to: ./reports/traces/Positive-Scenario1758258254995.zip
+[2025-09-19 10:34:17] [INFO] [hooks]: Scenario completed in 40890ms
+[2025-09-19 10:34:17] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 10:34:17] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 16:00:11] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 16:00:11] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 16:00:11] [INFO] [hooks]: Setting up test environment
+[2025-09-19 16:00:11] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 16:00:11] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:00:11] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 16:00:16] [INFO] [hooks]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:00:16] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 16:00:22] [INFO] [hooks]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:00:23] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/User-successfully-creates-a-new-event-registration1758277822674-failure.png
+[2025-09-19 16:00:23] [INFO] [hooks]: Trace saved to: ./reports/traces/User-successfully-creates-a-new-event-registration1758277823734.zip
+[2025-09-19 16:00:25] [INFO] [hooks]: Scenario completed in 9270ms
+[2025-09-19 16:00:25] [INFO] [flight-status-steps]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:00:25] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 16:00:25] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 16:00:25] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 16:00:25] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 16:05:48] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 16:05:48] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 16:05:48] [INFO] [hooks]: Setting up test environment
+[2025-09-19 16:05:48] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 16:05:48] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:05:48] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 16:05:54] [INFO] [hooks]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:05:54] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 16:05:59] [INFO] [hooks]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:06:00] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/User-successfully-creates-a-new-event-registration1758278159887-failure.png
+[2025-09-19 16:06:00] [INFO] [hooks]: Trace saved to: ./reports/traces/User-successfully-creates-a-new-event-registration1758278160383.zip
+[2025-09-19 16:06:01] [INFO] [hooks]: Scenario completed in 7464ms
+[2025-09-19 16:06:01] [INFO] [flight-status-steps]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:06:01] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 16:06:01] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 16:06:01] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 16:06:01] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 16:21:47] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 16:21:47] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 16:21:47] [INFO] [hooks]: Setting up test environment
+[2025-09-19 16:21:47] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 16:21:47] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:21:47] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 16:21:52] [INFO] [hooks]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:21:52] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 16:22:03] [INFO] [hooks]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:22:03] [INFO] [flight-status-steps]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:22:04] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 16:22:04] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 16:22:04] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 16:22:04] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 16:24:19] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 16:24:19] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 16:24:19] [INFO] [hooks]: Setting up test environment
+[2025-09-19 16:24:19] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 16:24:19] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:24:19] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 16:24:27] [INFO] [hooks]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:24:27] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 16:25:40] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 16:25:40] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 16:25:40] [INFO] [hooks]: Setting up test environment
+[2025-09-19 16:25:40] [INFO] [hooks]: Test environment setup complete
+[2025-09-19 16:25:40] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:25:40] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 16:25:47] [INFO] [hooks]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:25:47] [INFO] [hooks]: Using browser: chrome
+[2025-09-19 16:25:56] [INFO] [hooks]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:25:57] [INFO] [hooks]: Screenshot saved to: ./reports/screenshots/User-successfully-creates-a-new-event-registration1758279356504-failure.png
+[2025-09-19 16:25:57] [INFO] [hooks]: Trace saved to: ./reports/traces/User-successfully-creates-a-new-event-registration1758279357157.zip
+[2025-09-19 16:25:58] [INFO] [hooks]: Scenario completed in 11434ms
+[2025-09-19 16:25:58] [INFO] [flight-status-steps]: Finishing scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 16:25:58] [INFO] [hooks]: Cleaning up test environment
+[2025-09-19 16:25:58] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 16:25:58] [INFO] [hooks]: Test environment cleanup complete
+[2025-09-19 16:25:58] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 17:17:59] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 17:17:59] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 17:17:59] [INFO] [hooks]: Setting up test directories
+[2025-09-19 17:17:59] [INFO] [hooks]: Test directories created
+[2025-09-19 17:17:59] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 17:17:59] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 17:18:06] [INFO] [hooks]: Starting test: User successfully creates a new event registration
+[2025-09-19 17:18:28] [INFO] [hooks]: Browser ready
+[2025-09-19 17:18:31] [INFO] [hooks]: Test completed in 24606ms
+[2025-09-19 17:18:31] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 17:18:31] [INFO] [hooks]: Tests completed
+[2025-09-19 17:18:31] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 17:18:31] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 17:20:40] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 17:20:40] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 17:20:40] [INFO] [hooks]: Setting up test directories
+[2025-09-19 17:20:40] [INFO] [hooks]: Test directories created
+[2025-09-19 17:20:40] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 17:20:40] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 17:20:45] [INFO] [hooks]: Starting test: User successfully creates a new event registration
+[2025-09-19 17:20:54] [INFO] [hooks]: Browser ready
+[2025-09-19 17:20:55] [INFO] [hooks]: Test completed in 10758ms
+[2025-09-19 17:20:55] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 17:20:55] [INFO] [hooks]: Tests completed
+[2025-09-19 17:20:55] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 17:20:55] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 17:49:32] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 17:49:32] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 17:49:32] [INFO] [hooks]: Setting up test directories
+[2025-09-19 17:49:32] [INFO] [hooks]: Test directories created
+[2025-09-19 17:49:32] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 17:49:32] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 17:49:37] [INFO] [hooks]: Starting test: User successfully creates a new event registration
+[2025-09-19 17:49:45] [INFO] [hooks]: Browser ready
+[2025-09-19 17:49:45] [INFO] [wrapper]: Starting action with 3 retries and 1000ms delay
+[2025-09-19 17:49:45] [INFO] [wrapper]: Attempt 1/3
+[2025-09-19 17:49:45] [INFO] [wrapper]: Navigating to: https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/meetings-and-conventions.html#/
+[2025-09-19 17:49:55] [INFO] [event-registration-steps]: Navigated to https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/meetings-and-conventions.html#/
+[2025-09-19 17:49:55] [INFO] [wrapper]: Attempt 1 succeeded
+[2025-09-19 17:49:56] [INFO] [event-registration-steps]: Navigated to https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/meetings-and-conventions.html#/
+[2025-09-19 17:49:56] [INFO] [wrapper]: Starting action with 3 retries and 1000ms delay
+[2025-09-19 17:49:56] [INFO] [wrapper]: Attempt 1/3
+[2025-09-19 17:49:56] [INFO] [wrapper]: Attempting to click on: //a[text()='Register your event']
+[2025-09-19 17:49:58] [INFO] [wrapper]: Successfully clicked on: //a[text()='Register your event']
+[2025-09-19 17:49:58] [INFO] [event-registration-steps]: Clicked on Register Your Event
+[2025-09-19 17:49:58] [INFO] [wrapper]: Attempt 1 succeeded
+[2025-09-19 17:49:58] [INFO] [wrapper]: Starting action with 3 retries and 1000ms delay
+[2025-09-19 17:49:58] [INFO] [wrapper]: Attempt 1/3
+[2025-09-19 17:50:28] [WARN] [wrapper]: Attempt 1/3 failed: page.waitForLoadState: Timeout 30000ms exceeded.
+[2025-09-19 17:50:28] [INFO] [wrapper]: Waiting 1000ms before retry attempt 2
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempt 2/3
+[2025-09-19 17:50:29] [INFO] [event-registration-steps]: Switched to new tab
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempt 2 succeeded
+[2025-09-19 17:50:29] [INFO] [wrapper]: Starting action with 3 retries and 1000ms delay
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempt 1/3
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempting to click on: //select[@id='industryType']
+[2025-09-19 17:50:29] [INFO] [wrapper]: Successfully clicked on: //select[@id='industryType']
+[2025-09-19 17:50:29] [INFO] [event-registration-steps]: Clicked on Industry Type dropdown
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempt 1 succeeded
+[2025-09-19 17:50:29] [INFO] [wrapper]: Starting action with 3 retries and 1000ms delay
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempt 1/3
+[2025-09-19 17:50:29] [INFO] [wrapper]: Attempting to click on: //select[@id='industryType']/option[@value='1']
+[2025-09-19 17:52:29] [ERROR] [wrapper]: Failed to click on //select[@id='industryType']/option[@value='1']: locator.waitFor: Timeout 120000ms exceeded.
+Call log:
+[2m  - waiting for locator('//select[@id=\'industryType\']/option[@value=\'1\']') to be visible[22m
+[2m    238 × locator resolved to hidden <option value="1">Consulting/Engineering                            </option>[22m
+
+[2025-09-19 17:52:29] [WARN] [wrapper]: Attempt 1/3 failed: locator.waitFor: Timeout 120000ms exceeded.
+Call log:
+[2m  - waiting for locator('//select[@id=\'industryType\']/option[@value=\'1\']') to be visible[22m
+[2m    238 × locator resolved to hidden <option value="1">Consulting/Engineering                            </option>[22m
+
+[2025-09-19 17:52:29] [INFO] [wrapper]: Waiting 1000ms before retry attempt 2
+[2025-09-19 17:52:30] [INFO] [wrapper]: Attempt 2/3
+[2025-09-19 17:52:30] [INFO] [wrapper]: Attempting to click on: //select[@id='industryType']/option[@value='1']
+[2025-09-19 17:53:24] [ERROR] [wrapper]: Failed to click on //select[@id='industryType']/option[@value='1']: locator.waitFor: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('//select[@id=\'industryType\']/option[@value=\'1\']') to be visible[22m
+[2m    110 × locator resolved to hidden <option value="1">Consulting/Engineering                            </option>[22m
+
+[2025-09-19 17:53:24] [WARN] [wrapper]: Attempt 2/3 failed: locator.waitFor: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('//select[@id=\'industryType\']/option[@value=\'1\']') to be visible[22m
+[2m    110 × locator resolved to hidden <option value="1">Consulting/Engineering                            </option>[22m
+
+[2025-09-19 17:53:24] [INFO] [wrapper]: Waiting 1000ms before retry attempt 3
+[2025-09-19 17:53:24] [WARN] [hooks]: Skipping screenshot: page is not available or already closed
+[2025-09-19 18:02:20] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 18:02:20] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 18:02:20] [INFO] [hooks]: Setting up test directories
+[2025-09-19 18:02:20] [INFO] [hooks]: Test directories created
+[2025-09-19 18:02:20] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 18:02:20] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 18:02:25] [INFO] [hooks]: Starting test: User successfully creates a new event registration
+[2025-09-19 18:02:33] [INFO] [hooks]: Browser ready
+[2025-09-19 18:03:33] [INFO] [hooks]: Screenshot saved: ./reports/screenshots/User successfully creates a new event registration-failure.png
+[2025-09-19 18:03:33] [INFO] [hooks]: Test completed in 68763ms
+[2025-09-19 18:03:33] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 18:03:33] [INFO] [hooks]: Tests completed
+[2025-09-19 18:03:33] [INFO] [flight-status-steps]: Scenario completed in 68764ms
+[2025-09-19 18:03:33] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 18:03:33] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 18:29:17] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 18:29:17] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 18:29:17] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 18:29:17] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 18:30:53] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 18:30:53] [INFO] [flight-status-steps]: Scenario completed in 89732ms
+[2025-09-19 18:30:53] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 18:30:53] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 18:43:11] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 18:43:11] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 18:43:11] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 18:43:11] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 18:44:21] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 18:44:21] [INFO] [flight-status-steps]: Scenario completed in 65149ms
+[2025-09-19 18:44:21] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 18:44:21] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:05:29] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:05:29] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:05:30] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:05:30] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:07:07] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:07:07] [INFO] [flight-status-steps]: Scenario completed in 87086ms
+[2025-09-19 19:07:08] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:07:08] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:37:57] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:37:57] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:37:57] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:37:57] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:39:12] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:39:12] [INFO] [flight-status-steps]: Scenario completed in 68073ms
+[2025-09-19 19:39:12] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:39:12] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:44:47] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:44:47] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:44:47] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:44:47] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:45:42] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:45:42] [INFO] [flight-status-steps]: Scenario completed in 48791ms
+[2025-09-19 19:45:42] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:45:42] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:46:12] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:46:12] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:46:12] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:46:12] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:47:05] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:47:05] [INFO] [flight-status-steps]: Scenario completed in 47695ms
+[2025-09-19 19:47:05] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:47:05] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:50:48] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:50:49] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:50:49] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:50:49] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:51:42] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:51:42] [INFO] [flight-status-steps]: Scenario completed in 47761ms
+[2025-09-19 19:51:42] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:51:42] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 19:54:52] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 19:54:52] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 19:54:52] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 19:54:52] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 19:55:46] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 19:55:46] [INFO] [flight-status-steps]: Scenario completed in 47140ms
+[2025-09-19 19:55:46] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 19:55:46] [INFO] [flight-status-steps]: Test environment cleanup complete
+[2025-09-19 20:06:15] [INFO] [flight-status-steps]: Setting up test environment
+[2025-09-19 20:06:15] [INFO] [flight-status-steps]: Test environment setup complete
+[2025-09-19 20:06:15] [INFO] [flight-status-steps]: Starting scenario: User-successfully-creates-a-new-event-registration
+[2025-09-19 20:06:15] [INFO] [flight-status-steps]: Using browser: chrome
+[2025-09-19 20:07:03] [INFO] [flight-status-steps]: Finishing scenario: User successfully creates a new event registration
+[2025-09-19 20:07:03] [INFO] [flight-status-steps]: Scenario completed in 43387ms
+[2025-09-19 20:07:03] [INFO] [flight-status-steps]: Cleaning up test environment
+[2025-09-19 20:07:03] [INFO] [flight-status-steps]: Test environment cleanup complete
